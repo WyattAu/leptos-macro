@@ -1,11 +1,11 @@
 # leptos-macro
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Procedural macros for Leptos components — boilerplate reduction for lib.rs, feature flags, and prop defaults. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [leptos-derive](https://docs.rs/leptos-derive): v?, 
-- [leptos-macros](https://docs.rs/leptos-macros): v?, 
+- [leptos-derive](https://docs.rs/leptos-derive): v0.0.0, Procedural macros for Leptos components — boilerplate reduction for lib.rs, feature flags, and prop defaults
+- [leptos-macros](https://docs.rs/leptos-macros): v0.1.1, Procedural macros for Leptos components: boilerplate reduction for lib.rs, feature flags, and prop defaults
 
 ## Docs
 
